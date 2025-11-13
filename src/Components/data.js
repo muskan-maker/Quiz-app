@@ -1,0 +1,42 @@
+export const data=[
+    {
+        question:"Which device is required for the Internet connection?",
+        option1:"Router",
+        option2:"Switch",
+        option3:"Modem",
+        option4:"Access Point",
+        ans:1,
+    },
+    {
+        question:"Which of the following is a programming language?",
+        option1:"HTML",
+        option2:"CSS",
+        option3:"JavaScript",
+        option4:"All of the above",
+        ans:4,
+    },
+    {
+        question:"Which of the following is not a JavaScript framework?",
+        option1:"React",
+        option2:"Angular",
+        option3:"Vue",
+        option4:"Django",
+        ans:4,
+    },
+    {
+        question:"Which of the following is used to style web pages?",
+        option1:"HTML",
+        option2:"CSS",
+        option3:"JavaScript",
+        option4:"All of the above",
+        ans:4,
+    },
+    {
+        question:"Which of the following is not a backend programming language?",
+        option1:"Python",
+        option2:"Java",
+        option3:"JavaScript",
+        option4:"HTML",
+        ans:4,
+    },
+];
